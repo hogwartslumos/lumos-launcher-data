@@ -1,11 +1,11 @@
 {
-  "version": "0.4.0",
-  "notes": "Lista de servidores assinada e atualizações pelo GitHub; ícone na bandeja; idioma; instância única.",
-  "pub_date": "2026-12-16T19:26:56.748Z",
+  "version": "0.4.1",
+  "notes": "",
+  "pub_date": "2026-12-16T19:43:19.797Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHZYNVFmdE9xM0hyZStLNFdLTHYydzgveWkxcm9Gb0lRSitNMzVycGVPZnRQdUZueXdXTWYwRGdPME5sSVNsOEJWTjYzYmFuaWpFQmFlYUgyMVorY2ZwR29KVzVaeEFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDQ5MjA0CWZpbGU6Tm9jdGlzTGF1bmNoZXItMC40LjAtc2V0dXAuZXhlClMrT2tlWmUwTXdNa25IYWU4ZEtST2gxT3pkVkJTWjFCMmtTTHpSNmhCWktvS081c0ErWS9HQ2Z6ZlJGWTUzR1RFckJPc1RVaDd0SXpySzVVcFZaV0RRPT0K",
-      "url": "https://github.com/hogwartslumos/noctis-launcher-data/releases/download/launcher-0.4.0/NoctisLauncher-0.4.0-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHZYNVFmdE9xM0h0ZEJXRXk2YUR5WGg0S3JtRW1nS1VQZmpnbktOR0pzTC9LZWJZRnVKUGpiY2FlYzN5QUdTWGF4WTNpdDJldXhYWGxxNWVwZ2NsNEhSaS83cmM1Q0FFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDUwMTg4CWZpbGU6Tm9jdGlzTGF1bmNoZXItMC40LjEtc2V0dXAuZXhlCkRlMkpvMHBIZVk0THhJbkJDVUFpektFVnpwYjlhbEx3STVjMS80ZzlMdkxYQnFBcklYZFhWa2JrSDU2WWhTazFNRnFTZDM1bGczL0M2WVBvOHdXbEJBPT0K",
+      "url": "https://github.com/hogwartslumos/noctis-launcher-data/releases/download/launcher-0.4.1/NoctisLauncher-0.4.1-setup.exe"
     }
   }
 }
