@@ -19,6 +19,8 @@
       "language": "pt",
       "about": "Roleplay em português: aulas, casas e uma Hogwarts viva.",
       "status": "http://89.213.41.237:27080/status",
+      "ingresso": "http://89.213.41.237:27080/ingresso",
+      "ticket": false,
       "discord": "",
       "website": "",
       "rules": ""
