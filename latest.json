@@ -1,11 +1,11 @@
 {
-  "version": "0.4.3",
-  "notes": "Correções de segurança",
-  "pub_date": "2026-12-17T19:24:22.036Z",
+  "version": "0.4.4",
+  "notes": "Tela de carregamento até o jogo abrir, o launcher volta quando o jogo fecha e avisa se você caiu ou foi desconectado, e o Lumos RP fica nos favoritos do ArcaneMP.",
+  "pub_date": "2026-12-17T21:00:53.789Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHZYNVFmdE9xM00rYXZ4czljTlR1VCs5TjFYcHBZQUpvVVRjYzRyUlc5SUpVdHF2VkhrdEpSZUJTUFVxZHZQU2twSnJWUXg0KzFES1c0Y2Y3M0EyNzZpc2o0YXVFeGdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTM1NDUwCWZpbGU6Tm9jdGlzTGF1bmNoZXItMC40LjMtc2V0dXAuZXhlCjZlVTNFd3dIV21LTkdRM0I4SU5naUZON0FZT0FSQW1sOHlnWW05M042eTdTQ2FTb2hsOW5EeXZsT3NZbVJGZGVXYlRNT0FESDBhT0pLdDNkeC9yWURRPT0K",
-      "url": "https://github.com/hogwartslumos/noctis-launcher-data/releases/download/launcher-0.4.3/NoctisLauncher-0.4.3-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHZYNVFmdE9xM0tSMzZuNTFDOFlsQkdydXpKQ2NmazdlUG1qZFh1WmJJSjJSeTAvWTB2bGdSS0c5THZNVVhZMWovQ2p6VEJSQ0tQTjY0WkZIbzA0SWd1UTdoTm1aK1FZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTQxMjQzCWZpbGU6THVtb3NMYXVuY2hlci0wLjQuNC1zZXR1cC5leGUKd3FGQ0lodXM3UG5ISkJCNzFZRXgybUtJQkppQUN4RTRCdDBsVUhsVE4rOHBuVWJuT3c1M1AxeWZFbHlheTBOemJNREtyUlFCVHphZDg2RndobG83RGc9PQo=",
+      "url": "https://github.com/hogwartslumos/lumos-launcher-data/releases/download/launcher-0.4.4/LumosLauncher-0.4.4-setup.exe"
     }
   }
 }
