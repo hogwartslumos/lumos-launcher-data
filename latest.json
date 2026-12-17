@@ -1,11 +1,11 @@
 {
-  "version": "0.4.2",
-  "notes": "Ingresso do servidor ao abrir o jogo; busca automática do jogo e visual novo.",
-  "pub_date": "2026-12-16T20:54:34.487Z",
+  "version": "0.4.3",
+  "notes": "Correções de segurança",
+  "pub_date": "2026-12-17T19:24:22.036Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHZYNVFmdE9xM0U5RXBFNHBTTkc1b1JpL0JsUmFiek1kd00wUkZCZHZoenZuWlBXQ1N2c1VpTGt5U0VpMmY1NjFpbVlwMnNJM1RKbXF1RkIrL05kdGNXbGhNTDF1UHdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDU0NDYzCWZpbGU6Tm9jdGlzTGF1bmNoZXItMC40LjItc2V0dXAuZXhlCldyTjh4NEg5YzlPY2ZpNnk2YjBOWUdtZDJMcXdxejdxcHFhMVZhckFUVE5LcjRhSmFmY0xXRVF4UStIdkVBOEJKZk11cmR2QTdTY3dzWkxOTkE4ZkNnPT0K",
-      "url": "https://github.com/hogwartslumos/noctis-launcher-data/releases/download/launcher-0.4.2/NoctisLauncher-0.4.2-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHZYNVFmdE9xM00rYXZ4czljTlR1VCs5TjFYcHBZQUpvVVRjYzRyUlc5SUpVdHF2VkhrdEpSZUJTUFVxZHZQU2twSnJWUXg0KzFES1c0Y2Y3M0EyNzZpc2o0YXVFeGdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTM1NDUwCWZpbGU6Tm9jdGlzTGF1bmNoZXItMC40LjMtc2V0dXAuZXhlCjZlVTNFd3dIV21LTkdRM0I4SU5naUZON0FZT0FSQW1sOHlnWW05M042eTdTQ2FTb2hsOW5EeXZsT3NZbVJGZGVXYlRNT0FESDBhT0pLdDNkeC9yWURRPT0K",
+      "url": "https://github.com/hogwartslumos/noctis-launcher-data/releases/download/launcher-0.4.3/NoctisLauncher-0.4.3-setup.exe"
     }
   }
 }
