@@ -1,11 +1,11 @@
 {
-  "version": "0.4.5",
-  "notes": "Tela de carregamento separada, launcher sem borda e correções: o launcher agora reconhece o jogo aberto, não abre uma segunda cópia e não aparece quando você sai pelo Desconectar.",
-  "pub_date": "2026-12-18T01:42:44.700Z",
+  "version": "0.4.6",
+  "notes": "A atualização agora acontece dentro do launcher, sem abrir instalador, e ele reabre sozinho. Fechar o launcher fecha de verdade: não fica mais escondido na bandeja.",
+  "pub_date": "2026-12-18T03:08:21.356Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHZYNVFmdE9xM0VYZnVUUGd5SEovUTMwL2JEL1FYNmNDS29Hb3VVc20wcG9rZEZYT253TWRZTkc5Zk85RmNmYU5rT056SG5HOFVGbkIzWFVVN3FTK2l3Q3pQbkxNRGdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTU4MTUzCWZpbGU6THVtb3NMYXVuY2hlci0wLjQuNS1zZXR1cC5leGUKK0dmMmVFTEFOKzV3QzM5ZjFydGlSUzE2aFZ5aTkrRVljdVkyMVFlZWZHcnE1eXFTM1dUem12aTFFckZFTWRuVVNYWWNhTno2Zkx6TEo4SGFFcWtCREE9PQo=",
-      "url": "https://github.com/hogwartslumos/lumos-launcher-data/releases/download/launcher-0.4.5/LumosLauncher-0.4.5-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHZYNVFmdE9xM0U5ZlZXRjNVNVNMeGgvQjQ0UGpmZjdOWHVzdVpTdFdrUlhHZDkxb1RvU04yZUdjc3BCOERHM3lNZ1lURFAxRHhMT29DYVd5NXYwekFkR2VQUlNqSVFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTYzMjkxCWZpbGU6THVtb3NMYXVuY2hlci0wLjQuNi1zZXR1cC5leGUKVVM1Qld1cFF1T0FyQkMxbi9teVhCUlN4ZitkSEVleW1Yd1BqemJkQ0MxMXo5bENYeTVpN2RqV3BTWTdIWWpLa1AyUVV3Snd4d1dKOTZxVU5zaWJLQlE9PQo=",
+      "url": "https://github.com/hogwartslumos/lumos-launcher-data/releases/download/launcher-0.4.6/LumosLauncher-0.4.6-setup.exe"
     }
   }
 }
