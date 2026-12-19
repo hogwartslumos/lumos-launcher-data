@@ -1,11 +1,11 @@
 {
-  "version": "0.4.7",
-  "notes": "Configure a sua voz: aperte F9 no jogo e fale cada feitiço 3 vezes. O launcher confere se você falou o feitiço certo, grava a sua voz e passa a reconhecer os feitiços do seu jeito.",
-  "pub_date": "2026-12-19T01:59:33.184Z",
+  "version": "0.4.8",
+  "notes": "Gravação de voz (F9) mais tolerante: não recusa mais a fala certa como diferente ou não entendida. Feitiço gravado é reconhecido pela sua voz e, se não bater, ainda pelo nome.",
+  "pub_date": "2026-12-19T02:17:31.025Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHZYNVFmdE9xM0cwTHg5QWgzeTNibEZKZk9NU3JyZWtYOVFocnFma1dhU2x0RHZNUWxYbjhkYlY0WlBnZ3dKQkZlZHNXR1FhNm9rWDAyN3lydGdTRVVNNWcrS3FJVGdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjQ1NTYxCWZpbGU6THVtb3NMYXVuY2hlci0wLjQuNy1zZXR1cC5leGUKelBBM3VIQVNSTGdtN1F1azNidlMvWDRIS295TFlWZk16Z1JnVlJ6RmxOaUpScVEwYW53SjBBcUMrZVdVcmJCV1J2RmVXcm40OTJTbkpnbGNBR1BBQ3c9PQo=",
-      "url": "https://github.com/hogwartslumos/lumos-launcher-data/releases/download/launcher-0.4.7/LumosLauncher-0.4.7-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHZYNVFmdE9xM05Lc3g2cndBalJsODdjLzdEK21DNGlDQ1UrSW9sTkRUKzJNL1ZIUzhIZ0VlRzBkR3kwVmplRDNROFhTY2Z4QUNPdzU5WW04ekl1cTA3RllZNTlVbHdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjQ2NjM5CWZpbGU6THVtb3NMYXVuY2hlci0wLjQuOC1zZXR1cC5leGUKeGlQRFJXckpCSEhCRDR0SStna3BlYzZhTlVwNDRURG1ISUJIYmlZdmFwYzZoN3JlT2NlK3U5L1hoME9Ta0hNOURvcGlXb1g4VTVpRXA3eklBSmtGQ3c9PQo=",
+      "url": "https://github.com/hogwartslumos/lumos-launcher-data/releases/download/launcher-0.4.8/LumosLauncher-0.4.8-setup.exe"
     }
   }
 }
