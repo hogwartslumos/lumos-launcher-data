@@ -1,11 +1,11 @@
 {
-  "version": "0.4.8",
-  "notes": "Gravação de voz (F9) mais tolerante: não recusa mais a fala certa como diferente ou não entendida. Feitiço gravado é reconhecido pela sua voz e, se não bater, ainda pelo nome.",
-  "pub_date": "2026-12-19T02:17:31.025Z",
+  "version": "0.5.0",
+  "notes": "ArcaneMP 1.20.0 e nova chave de segurança do launcher.",
+  "pub_date": "2026-12-24T13:52:36.192Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHZYNVFmdE9xM05Lc3g2cndBalJsODdjLzdEK21DNGlDQ1UrSW9sTkRUKzJNL1ZIUzhIZ0VlRzBkR3kwVmplRDNROFhTY2Z4QUNPdzU5WW04ekl1cTA3RllZNTlVbHdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjQ2NjM5CWZpbGU6THVtb3NMYXVuY2hlci0wLjQuOC1zZXR1cC5leGUKeGlQRFJXckpCSEhCRDR0SStna3BlYzZhTlVwNDRURG1ISUJIYmlZdmFwYzZoN3JlT2NlK3U5L1hoME9Ta0hNOURvcGlXb1g4VTVpRXA3eklBSmtGQ3c9PQo=",
-      "url": "https://github.com/hogwartslumos/lumos-launcher-data/releases/download/launcher-0.4.8/LumosLauncher-0.4.8-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSemN5NjBDL3FjY2NIa1FzREFPbktUOUhiZFhCK1UwSWErUnQxbWhlT1FIaUVWK0hXdDJwV05JanYzRitHWkk0eUQrQW53L0w1UklQOWRTUHp3amJ0c3kwL2k4dVViTGdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTIwMzQwCWZpbGU6THVtb3NMYXVuY2hlci0wLjUuMC1zZXR1cC5leGUKQStkZmMyS0hTbldnNEVVc3plTTBDb1p5cDdWZ3BhTzV3aFlDRUpzZzErdnZlMjFOZ2FlTjlDRUJMVUIvK3RNNTNucjZkbDRNODRYb0psdlE2MTl6QUE9PQo=",
+      "url": "https://github.com/hogwartslumos/lumos-launcher-data/releases/download/launcher-0.5.0/LumosLauncher-0.5.0-setup.exe"
     }
   }
 }
