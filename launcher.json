@@ -3,11 +3,11 @@
   "minLauncher": "0.1.0",
   "portal": "http://89.213.41.237:27080",
   "build": {
-    "version": "1.18.2",
-    "url": "https://github.com/hogwartslumos/lumos-launcher-data/releases/download/cliente-1.18.2/ArcaneMP-1.18.2.zip",
-    "sha256": "c01c18c9c8bb4c75de065ec793f85ac6369799100f4d5e8b73606d76e7899aa4",
-    "bytes": 446993629,
-    "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSHZYNVFmdE9xM09WeFQ2M3N4bkc0MUxsWEVLRTEyM0JPL3V0MUdud2hXZHhiTi9CbG1BQy8xV3dmM0NSMW9QV3ZVUlVSVU9rYU1xZUoxNlBZQ1ZWWWtQNFpCdXg0SFFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDIyNjEyCWZpbGU6Y2xpZW50ZS0xLjE4LjIudHh0ClU3V1hXcDJrS283aW1xRnZLTDBSSkJrTGxsUnpjYXlYdTRISTVIalAwenpGdE9VQmpVRm95VlMyZzBGTXhNWDZyYStJRERQbzRicjBwaXl5NlloNUN3PT0K"
+    "version": "1.20.0",
+    "url": "https://github.com/hogwartslumos/lumos-launcher-data/releases/download/cliente-1.20.0/ArcaneMP-1.20.0.zip",
+    "sha256": "83fbfbc24429dfa7dc4f84bf043f3d93fe2fd8108eb533a3a74aa7d43e06efa9",
+    "bytes": 321703036,
+    "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSemN5NjBDL3FjY2R3M1ptMzZaQ3hjRDlTdVM2bEpoNndoMG0yZFpSd0JxV2dEWHduRmJmb1ZrajVjYnBOQi9xWjNyaTlEeCtLSDFuZWF0bFF6ekxUeWVTd2Q3OFpqUXcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTIwMjk1CWZpbGU6Y2xpZW50ZS0xLjIwLjAudHh0CmtYdmluNEp5NDAvQzI1MHBiZ0JlakZWbFFvbnAzMVQvRVVVbXVBVWs3R1l4Z2pXdE1jMjFyakdwWmJRVjFLai9XR3VwczFiaFpyak9QUEZYOFpOeENRPT0K"
   },
   "servers": [
     {
